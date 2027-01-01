@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Aster Agent
+Name[ar]=وكيل Aster
+Comment=Offline-capable AI chat agent with workspace-scoped file tools
+Comment[ar]=وكيل محادثة ذكي يعمل دون اتصال مع أدوات ملفات محصورة بمساحة العمل
+Exec=aster-agent
+Icon=dev.aster.agent
+Terminal=false
+Categories=Development;Utility;
+Keywords=AI;Chat;Agent;Ollama;Local;
+StartupWMClass=aster-agent

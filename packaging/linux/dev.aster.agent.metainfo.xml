@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>dev.aster.agent</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Aster Agent</name>
+  <name xml:lang="ar">وكيل Aster</name>
+  <summary>Offline-capable AI chat agent with workspace-scoped file tools</summary>
+  <summary xml:lang="ar">وكيل محادثة ذكي يعمل دون اتصال مع أدوات ملفات محصورة بمساحة العمل</summary>
+  <description>
+    <p>Aster Agent is a GNOME/Libadwaita-inspired desktop chat agent written in Rust.
+       It stores conversations in SQLite, enforces a strict 4096-token context budget
+       with deterministic pruning and rolling summaries, and offers workspace-scoped
+       file tools that show a unified diff and require explicit approval before writing.</p>
+    <p xml:lang="ar">وكيل Aster هو تطبيق محادثة بواجهة مستوحاة من GNOME/Libadwaita مكتوب بلغة Rust.
+       يحفظ المحادثات في SQLite، يفرض ميزانية سياق صارمة قدرها 4096 توكن مع تقليم حتمي
+       وملخصات متدحرجة، ويوفر أدوات ملفات محصورة بمساحة العمل تعرض الفرق الموحّد وتطلب
+       موافقتك الصريحة قبل الكتابة.</p>
+  </description>
+  <launchable type="desktop-id">aster-agent.desktop</launchable>
+  <url type="homepage">https://github.com/aster-ai/aster-agent</url>
+  <url type="bugtracker">https://github.com/aster-ai/aster-agent/issues</url>
+  <developer_name>Aster AI</developer_name>
+  <releases>
+    <release version="0.1.0" date="2027-01-01"/>
+  </releases>
+  <content_rating type="oars-1.1"/>
+</component>

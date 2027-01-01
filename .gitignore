@@ -1,0 +1,41 @@
+# Rust / Cargo
+/target/
+**/*.rs.bk
+*.pdb
+
+# Node / Tauri frontend tooling
+/node_modules/
+/ui/node_modules/
+/ui/dist/
+**/gen/schemas/
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Local configuration & secrets (never commit API keys or local DBs)
+*.local.json
+*.env
+.env.*
+.aster/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Build artifacts
+*.appimage
+*.deb
+*.rpm
+*.exe
+*.msi
+*.dmg
+dist/
+release/
+SHA256SUMS.txt
